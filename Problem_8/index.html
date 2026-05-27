@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Searchable Dropdown</title>
+    <style>
+      #dropdown {
+        width: 200px;
+        padding: 5px;
+      }
+      .option {
+        padding: 5px;
+        cursor: pointer;
+      }
+      .option:hover {
+        background-color: lightgray;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Searchable Dropdown</h2>
+    <input
+      type="text"
+      id="searchBox"
+      placeholder="search..."
+      onkeyup="filterOption()"
+    />
+    <div id="dropdown">
+      <div class="option">Apple</div>
+      <div class="option">Orange</div>
+      <div class="option">Banana</div>
+      <div class="option">Mango</div>
+      <div class="option">Pineapple</div>
+      <div class="option">Dragon Fruit</div>
+    </div>
+    <script src="search.js"></script>
+  </body>
+</html>

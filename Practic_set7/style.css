@@ -1,0 +1,17 @@
+body {
+  height: 100%;
+  width: 100%;
+  background-color: red;
+}
+ul li {
+  border: 2px;
+  padding: 0px 23px;
+  list-style: none;
+}
+ul {
+  display: inline-flex;
+}
+* {
+  margin: 0%;
+  padding: 0%;
+}

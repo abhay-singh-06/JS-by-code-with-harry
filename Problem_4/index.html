@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accordion Expand</title>
+    <style>
+      .accordion {
+        background-color: #eee;
+        cursor: pointer;
+        padding: 15px;
+        width: 100%;
+        border: none;
+        text-align: left;
+        font-size: 18px;
+      }
+
+      .panel {
+        padding: 10px;
+        display: none;
+        background-color: #f9f9f9;
+      }
+    </style>
+  </head>
+  <body>
+    <h2><b>Accordion Example</b></h2>
+
+    <button class="accordion">Section1</button>
+    <div class="panel">
+      <p>this is content of Section1</p>
+    </div>
+
+    <button class="accordion">Section2</button>
+    <div class="panel">
+      <p>this is content of Section2</p>
+    </div>
+
+    <button class="accordion">Section3</button>
+    <div class="panel">
+      <p>this is content of Section4</p>
+    </div>
+    <script src="accordion.js"></script>
+  </body>
+</html>
